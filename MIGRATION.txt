@@ -1,0 +1,5 @@
+Migrated to own repo 2026-12-29 (Justin order "No make all one system" — one system, each own gauntlet).
+Interim preserved and linked, not deleted: https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/
+Own live site: https://justinahiggins614-cmyk.github.io/signature-void-bots/
+Speculative labeled. No defeating satellites/defense. By Anonymous of Peace. Free to use, no payment needed.
+Rollback: delete this repo (gh repo delete justinahiggins614-cmyk/signature-void-bots) — interim remains live.
