@@ -1,0 +1,31 @@
+{
+ "name": "Bot Simulator \u2014 2.0 public database",
+ "gauntlet": "Void Bots",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Bot Simulator in the Void Bots gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "VOI-bot-simulator",
+   "title": "Bot Simulator",
+   "category": "Void Bots",
+   "topic": "bot-simulator",
+   "kind": "speculative-simulator",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Bot Simulator in the Void Bots gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-void-bots/#VOI-bot-simulator",
+   "source": "Public educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "09f9bb94642dfd79"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Zero State \u2014 2.0 public database",
+ "gauntlet": "Void Bots",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Zero State in the Void Bots gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "VOI-zero-state",
+   "title": "Zero State",
+   "category": "Void Bots",
+   "topic": "zero-state",
+   "kind": "speculative-simulator",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Zero State in the Void Bots gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-void-bots/#VOI-zero-state",
+   "source": "Public educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "cdb95a2816bb4e82"
+  }
+ ]
+}
